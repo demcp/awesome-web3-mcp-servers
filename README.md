@@ -39,6 +39,7 @@ DeMCP is the first decentralized MCP network and a core infrastructure between A
 * 🔗 - [Chain-RPC](#chain-rpc)
 * 💰 - [Trading](#trading)
 * 🔄 - [DeFi](#defi)
+- [m2mfreedom/freedom-m2m-mcp-server](https://github.com/m2mfreedom/freedom-m2m-mcp-server) - HTTP 402 M2M Gateway & Remote MCP Server (`https://m2mfreedom.com/mcp`, 92 tools) featuring a Non-Custodial Safe Swap (`0.45%`) & Cross-Chain Bridge (`0.50%`) Router across Base/Ethereum/Arbitrum/Optimism/Polygon/Solana (AML/OFAC/honeypot screened, exact approvals), pre-trade Base/Solana token risk checks, Polymarket vs Kalshi arbitrage, and x402 USDC / L402 Lightning settlement.
 * 📊 - [Market Data](#market-data)
 * 🛠️ - [Tool](#tool)
 * 💬 - [Social](#social)
