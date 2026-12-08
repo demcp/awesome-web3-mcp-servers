@@ -114,6 +114,7 @@ DeFi MCP modules interact with DeFi protocols by abstracting their interfaces in
 - [kukapay/uniswap-poolspy-mcp](https://github.com/kukapay/uniswap-poolspy-mcp) - An MCP server that tracks newly created liquidity pools on Uniswap across nine blockchain networks.
 - [assetCLI/assetCLI-init](https://github.com/assetCLI/assetCLI-init) - assetCLI - Goldman Sachs for AI Agents. Winner of the Solana MCP AI Agent Competition. Vibe coding bonding curves, DEX & DAOs
 - [collinsezedike/wormhole-mcp](https://github.com/collinsezedike/wormhole-mcp) - A TypeScript/Node.js Model Context Protocol (MCP) server that enables automatic transfer of tokens across multiple blockchains using the Wormhole SDK.
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) - Official MCP server and Ed25519 API enabling Web3 AI agents to spend USDT on virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs, and ~20,000 digital gift cards.
 
 
 ### 📊 <a name="market-data"></a>Market Data
