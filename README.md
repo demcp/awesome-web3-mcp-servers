@@ -154,6 +154,8 @@ Market Data MCP modules retrieve real-time market data from on-chain and off-cha
 - [HubbleVision/hubble-ai-mcp](https://github.com/HubbleVision/hubble-ai-mcp) - Hubble is an AI-powered analytics tool that provides data analysis and visualization for Solana blockchain transactions with natural language queries.
 
 
+- [qhuanwrites/strata-solana-mcp](https://github.com/qhuanwrites/strata-solana-mcp) - Solana token safety data for agents: 0-100 risk score, mint and freeze authority, Token-2022 extensions, top-10 holder concentration, plus a free 627-token CSV. Remote MCP at https://strataagent.pythonanywhere.com/mcp (12 tools, no key).
+
 ### 🛠️ <a name="tool"></a>Tool
 
 Tool MCP modules offer auxiliary utilities for Web3, supporting smart contract interactions, data processing, monitoring, and automation across decentralized systems.
