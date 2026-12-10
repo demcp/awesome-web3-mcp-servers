@@ -156,6 +156,8 @@ Market Data MCP modules retrieve real-time market data from on-chain and off-cha
 
 ### 🛠️ <a name="tool"></a>Tool
 
+- [naonao7k7k-cloud/veerswap-mcp-server](https://github.com/naonao7k7k-cloud/veerswap-mcp-server) - Read-only MCP server for validating cryptocurrency wallet address formats and Memo/Destination-Tag requirements across 70+ networks ([guide](https://veerswap.com/guides/wrong-network)).
+
 Tool MCP modules offer auxiliary utilities for Web3, supporting smart contract interactions, data processing, monitoring, and automation across decentralized systems.
 
 - [solana-foundation/solana-dev-mcp](https://github.com/solana-foundation/solana-dev-mcp) - This repository demonstrates a simple implementation of a Model Context Protocol (MCP) server for Solana development.
