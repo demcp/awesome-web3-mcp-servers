@@ -152,6 +152,7 @@ Market Data MCP modules retrieve real-time market data from on-chain and off-cha
 - [CoinStatsHQ/coinstats-mcp](https://github.com/CoinStatsHQ/coinstats-mcp) - MCP Server for the CoinStats API. Provides access to cryptocurrency market data, portfolio tracking, and news.
 - [tony-42069/solana-mcp](https://github.com/tony-42069/solana-mcp) - A comprehensive Solana MCP (Model Context Protocol) server for analyzing memecoins, tracking trends, and providing AI-powered insights using cultural analysis and on-chain data.
 - [HubbleVision/hubble-ai-mcp](https://github.com/HubbleVision/hubble-ai-mcp) - Hubble is an AI-powered analytics tool that provides data analysis and visualization for Solana blockchain transactions with natural language queries.
+- [hello-zveno/card-weather-mcp](https://github.com/hello-zveno/card-weather-mcp) - Remote MCP server at https://mcp.cardweather.com (no auth, free) with dated, sourced rules for crypto debit and credit cards: fees, FX, cashback, limits, countries and recent changes, each with a source URL and check date.
 
 
 ### 🛠️ <a name="tool"></a>Tool
