@@ -120,6 +120,8 @@ DeFi MCP modules interact with DeFi protocols by abstracting their interfaces in
 
 Market Data MCP modules retrieve real-time market data from on-chain and off-chain sources via unified query interfaces.
 
+- [blixtrade/pump-fun-mcp](https://github.com/blixtrade/pump-fun-mcp) - Zero-dependency, read-only MCP server for Solana & pump.fun research: token info, rug checks, top holders, screener, whale and wallet trades. No API keys required.
+- [blixtrade/memecoin-mcp-server](https://github.com/blixtrade/memecoin-mcp-server) - Hosted Streamable HTTP (`https://api.memecoinapi.com/mcp`) and zero-dependency stdio MCP server for Solana, pump.fun and multi-chain memecoin launches, safety scores, bundles, dev history and wallet PnL.
 - [Nayshins/mcp-server-ccxt](https://github.com/Nayshins/mcp-server-ccxt) - An Model Context Protocol (MCP) server that provides real-time and historical cryptocurrency market data through integration with major exchanges.
 - [truss44/mcp-crypto-price](https://github.com/truss44/mcp-crypto-price) - A Model Context Protocol (MCP) server that provides comprehensive cryptocurrency analysis using the CoinCap API.
 - [heurist-network/heurist-mesh-mcp-server](https://github.com/heurist-network/heurist-mesh-mcp-server) - An Model Context Protocol (MCP) server that connects to Heurist Mesh APIs, providing Claude with access to various blockchain and web3 tools.
