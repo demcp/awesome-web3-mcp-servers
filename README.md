@@ -114,6 +114,7 @@ DeFi MCP modules interact with DeFi protocols by abstracting their interfaces in
 - [kukapay/uniswap-poolspy-mcp](https://github.com/kukapay/uniswap-poolspy-mcp) - An MCP server that tracks newly created liquidity pools on Uniswap across nine blockchain networks.
 - [assetCLI/assetCLI-init](https://github.com/assetCLI/assetCLI-init) - assetCLI - Goldman Sachs for AI Agents. Winner of the Solana MCP AI Agent Competition. Vibe coding bonding curves, DEX & DAOs
 - [collinsezedike/wormhole-mcp](https://github.com/collinsezedike/wormhole-mcp) - A TypeScript/Node.js Model Context Protocol (MCP) server that enables automatic transfer of tokens across multiple blockchains using the Wormhole SDK.
+- [BotShelfVampire/swaproute-mcp](https://github.com/BotShelfVampire/swaproute-mcp) - Non-custodial MCP server and CLI for swap and bridge quotes on EVM networks, Solana, Sui and Aptos. It returns unsigned transactions that the user signs in their own wallet. Flat 0.25% fee.
 
 
 ### 📊 <a name="market-data"></a>Market Data
