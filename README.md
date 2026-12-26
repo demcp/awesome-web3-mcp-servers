@@ -156,6 +156,7 @@ Market Data MCP modules retrieve real-time market data from on-chain and off-cha
 
 ### 🛠️ <a name="tool"></a>Tool
 
+- [idioma/txguard](https://github.com/idioma/txguard) - Pre-sign transaction simulation, token honeypot, EIP-712/ERC-4337/EIP-7702, and x402 payment firewall MCP server for AI agent wallets across 10 EVM chains + Solana.
 Tool MCP modules offer auxiliary utilities for Web3, supporting smart contract interactions, data processing, monitoring, and automation across decentralized systems.
 
 - [solana-foundation/solana-dev-mcp](https://github.com/solana-foundation/solana-dev-mcp) - This repository demonstrates a simple implementation of a Model Context Protocol (MCP) server for Solana development.
