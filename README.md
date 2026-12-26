@@ -83,6 +83,7 @@ Trading MCP modules perform trading operations by integrating with both DEX and 
 - [dcSpark/mcp-server-jupiter](https://github.com/dcSpark/mcp-server-jupiter) - This repository contains a Model Context Protocol (MCP) server that provides Claude with access to Jupiter's swap API.
 - [magnetai/mcp-free-usdc-transfer](https://github.com/magnetai/mcp-free-usdc-transfer) - An MCP server implementation enabling free USDC transfers on Base with Coinbase CDP MPC Wallet integration.
 - [kukapay/uniswap-trader-mcp](https://github.com/kukapay/uniswap-trader-mcp) - An MCP server for AI agents to automate token swaps on Uniswap DEX across multiple blockchains.
+- [idioma/swaprail](https://github.com/idioma/swaprail) - Non-custodial DEX swap aggregator MCP server for AI agents across 10 EVM chains: best-route quotes and unsigned swap transactions the user's own wallet signs, with an optional TxGuard pre-sign safety check.
 - [kukapay/freqtrade-mcp](https://github.com/kukapay/freqtrade-mcp) - An MCP server that integrates with the Freqtrade cryptocurrency trading bot.
 - [kukapay/jupiter-mcp](https://github.com/kukapay/jupiter-mcp) - An MCP server for executing token swaps on the Solana blockchain using Jupiter's new Ultra API.
 - [kukapay/pumpswap-mcp](https://github.com/kukapay/pumpswap-mcp) - Enabling AI agents to interact with PumpSwap for real-time token swaps and automated on-chain trading.
