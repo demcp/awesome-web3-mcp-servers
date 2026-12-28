@@ -121,6 +121,7 @@ DeFi MCP modules interact with DeFi protocols by abstracting their interfaces in
 Market Data MCP modules retrieve real-time market data from on-chain and off-chain sources via unified query interfaces.
 
 - [Nayshins/mcp-server-ccxt](https://github.com/Nayshins/mcp-server-ccxt) - An Model Context Protocol (MCP) server that provides real-time and historical cryptocurrency market data through integration with major exchanges.
+- [Cryptokly](https://cryptokly.com/en/connect?utm_source=awesome-web3-mcp) - A hosted remote MCP server (OAuth sign-in) for crypto market analysis in Claude and ChatGPT: live price, market context (Fear & Greed, market cap, news) and chart structure across five timeframes (trend, support/resistance zones, RSI, volume). Server URL: `https://cryptokly.com/mcp`
 - [truss44/mcp-crypto-price](https://github.com/truss44/mcp-crypto-price) - A Model Context Protocol (MCP) server that provides comprehensive cryptocurrency analysis using the CoinCap API.
 - [heurist-network/heurist-mesh-mcp-server](https://github.com/heurist-network/heurist-mesh-mcp-server) - An Model Context Protocol (MCP) server that connects to Heurist Mesh APIs, providing Claude with access to various blockchain and web3 tools.
 - [QuantGeekDev/coincap-mcp](https://github.com/QuantGeekDev/coincap-mcp) - A coincap mcp server to access crypto data from coincap API.
