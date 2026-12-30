@@ -100,6 +100,8 @@ Trading MCP modules perform trading operations by integrating with both DEX and 
 - [collinsezedike/jupiter-mcp](https://github.com/collinsezedike/jupiter-mcp) - a TypeScript/Node.js MCP server that facilitates instant token swaps and limit orders seamlessly on Solana using Jupiter. It provides utilities for managing Solana token metadata, token balance checks, token lists, and wallet-based operations using environment-based configuration.
 
 
+- [Ours MCP](https://github.com/oursmemeg-dev/ours-mcp) - Model Context Protocol server for 0% fee perpetual futures trading and permissionless meme coin launches on BNB Chain (https://ours.meme).
+
 ### 🔄 <a name="defi"></a>DeFi
 
 DeFi MCP modules interact with DeFi protocols by abstracting their interfaces into standardized callable modules.
