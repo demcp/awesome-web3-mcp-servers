@@ -84,6 +84,7 @@ Trading MCP modules perform trading operations by integrating with both DEX and 
 - [magnetai/mcp-free-usdc-transfer](https://github.com/magnetai/mcp-free-usdc-transfer) - An MCP server implementation enabling free USDC transfers on Base with Coinbase CDP MPC Wallet integration.
 - [kukapay/uniswap-trader-mcp](https://github.com/kukapay/uniswap-trader-mcp) - An MCP server for AI agents to automate token swaps on Uniswap DEX across multiple blockchains.
 - [kukapay/freqtrade-mcp](https://github.com/kukapay/freqtrade-mcp) - An MCP server that integrates with the Freqtrade cryptocurrency trading bot.
+- [CoinRebate](https://www.coinrebate.vip/en/developers) - CoinRebate compares trading fees, referral rebates and country availability across major crypto exchanges, with read-only MCP/API tools for AI agents.
 - [kukapay/jupiter-mcp](https://github.com/kukapay/jupiter-mcp) - An MCP server for executing token swaps on the Solana blockchain using Jupiter's new Ultra API.
 - [kukapay/pumpswap-mcp](https://github.com/kukapay/pumpswap-mcp) - Enabling AI agents to interact with PumpSwap for real-time token swaps and automated on-chain trading.
 - [kukapay/sui-trader-mcp](https://github.com/kukapay/sui-trader-mcp) - An MCP server designed for AI agents to perform optimal token swaps on the Sui blockchain.
